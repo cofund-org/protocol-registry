@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-05T22:13:32.003Z",
+ "lastRun": "2026-12-06T21:13:55.320Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -403,6 +403,7 @@
   "llama:4859:1726790400:BingX",
   "llama:4882:1748304000:Usual USD0",
   "llama:489:1666051200:Moola Market",
+  "llama:489:1796342400:Moola Market",
   "llama:4928:1752624000:BigONE",
   "llama:4932:1784073600:Ostium",
   "llama:493:1639785600:Grim Finance",
@@ -522,6 +523,7 @@
   "llama:6751:1794787200:Lighter Perps",
   "llama:6779:1787529600:PacaSwap DEX",
   "llama:6792:1772064000:Ploutos Money",
+  "llama:6809:1796428800:TokenWorks",
   "llama:680:1640995200:Tinyman",
   "llama:6842:1771459200:Velar Perps",
   "llama:6876:1760918400:Sharwa.Finance",
@@ -1366,6 +1368,7 @@
   "llama:none:1792800000:X100",
   "llama:none:1793059200:Zilliqa X-Bridge",
   "llama:none:1793145600:Hifi Finance",
+  "llama:none:1793404800:Talis Protocol",
   "llama:none:1793491200:BTCPay Server",
   "llama:none:1793577600:Mercado Bitcoin",
   "llama:none:1793836800:TENDRIL",
@@ -1389,6 +1392,7 @@
   "llama:none:1795910400:EYEONTHESKY (EOS)",
   "llama:none:1795910400:POTS Money",
   "llama:none:1796083200:Electrum-LTC",
+  "llama:none:1796515200:Dory",
   "llama:parent#allbridge:1787097600:Allbridge",
   "rekt:https://www.rekt.news/Social-Recovery-Wallets-are-Broken-by-Design",
   "rekt:https://www.rekt.news/defi-ux-problem",
