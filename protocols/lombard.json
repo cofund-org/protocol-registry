@@ -1,0 +1,48 @@
+{
+  "slug": "lombard",
+  "name": "Lombard",
+  "aliases": [
+    "lombard finance",
+    "lbtc"
+  ],
+  "category": "staking",
+  "defillamaIds": [
+    "5097",
+    "parent#lombard-finance"
+  ],
+  "website": "https://www.lombard.finance",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "lombard-evm-smart-contracts-mainnet",
+      "kind": "repo",
+      "url": "https://github.com/lombard-finance/evm-smart-contracts/blob/d7f2a0d4e0e2d086c9b6f390a531ce9bc0ea47b4/mainnet.json",
+      "description": "Lombard evm-smart-contracts repo, mainnet deployment addresses (StakedLBTC, Ethereum mainnet)"
+    }
+  ],
+  "contracts": [
+    {
+      "chainId": 1,
+      "address": "0x8236a87084f8B84306f72007F36F2618A5634494",
+      "label": "LBTC",
+      "sourceId": "lombard-evm-smart-contracts-mainnet",
+      "functions": [
+        {
+          "selector": "0x30b93d85",
+          "signature": "redeemForBtc(bytes,uint256)",
+          "label": "Unstake LBTC for BTC"
+        },
+        {
+          "selector": "0x6bc63893",
+          "signature": "mint(bytes,bytes)",
+          "label": "Mint LBTC for a notarized BTC deposit"
+        }
+      ],
+      "proxy": {
+        "implementation": "0x78C6f7b9192d72Df65f68514E55dF506BB2A3029",
+        "admin": "0xbae061C73876952aa2C5e483B74DfA785425f879"
+      }
+    }
+  ],
+  "incidents": []
+}

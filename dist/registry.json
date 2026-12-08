@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-27T04:18:12.209Z",
-  "gitSha": "9d723ee350d84054f4731c2536a0961473796a0a",
-  "digest": "0ec7b3cb7d8e71522183728e4ba68b35faf5b78890b8fb9da67b787e18014ef5",
+  "generatedAt": "2026-12-08T17:17:17.096Z",
+  "gitSha": "cea51cc7b7aa1858ba120e6798954c9ca9512173",
+  "digest": "01404491431b6dafbf72a584a4459d2e2762073c7c73f9e7fbd91922e39c4c4b",
   "protocols": [
     {
       "slug": "0x",
@@ -3468,6 +3468,54 @@
           "proxy": {
             "implementation": "0xE42C659Dc09109566720EA8b2De186c2Be7D94D9",
             "admin": "0x3e40D73EB977Dc6a537aF587D48316feE66E9C8c"
+          }
+        }
+      ],
+      "incidents": []
+    },
+    {
+      "slug": "lombard",
+      "name": "Lombard",
+      "aliases": [
+        "lombard finance",
+        "lbtc"
+      ],
+      "category": "staking",
+      "defillamaIds": [
+        "5097",
+        "parent#lombard-finance"
+      ],
+      "website": "https://www.lombard.finance",
+      "status": "ok",
+      "sources": [
+        {
+          "id": "lombard-evm-smart-contracts-mainnet",
+          "kind": "repo",
+          "url": "https://github.com/lombard-finance/evm-smart-contracts/blob/d7f2a0d4e0e2d086c9b6f390a531ce9bc0ea47b4/mainnet.json",
+          "description": "Lombard evm-smart-contracts repo, mainnet deployment addresses (StakedLBTC, Ethereum mainnet)"
+        }
+      ],
+      "contracts": [
+        {
+          "chainId": 1,
+          "address": "0x8236a87084f8B84306f72007F36F2618A5634494",
+          "label": "LBTC",
+          "sourceId": "lombard-evm-smart-contracts-mainnet",
+          "functions": [
+            {
+              "selector": "0x30b93d85",
+              "signature": "redeemForBtc(bytes,uint256)",
+              "label": "Unstake LBTC for BTC"
+            },
+            {
+              "selector": "0x6bc63893",
+              "signature": "mint(bytes,bytes)",
+              "label": "Mint LBTC for a notarized BTC deposit"
+            }
+          ],
+          "proxy": {
+            "implementation": "0x78C6f7b9192d72Df65f68514E55dF506BB2A3029",
+            "admin": "0xbae061C73876952aa2C5e483B74DfA785425f879"
           }
         }
       ],
