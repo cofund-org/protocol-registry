@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-10T04:22:53.151Z",
+ "lastRun": "2026-12-10T08:24:25.974Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -260,6 +260,7 @@
   "llama:3106:1698710400:Unibot",
   "llama:310:1622246400:Belt Finance",
   "llama:3117:1790035200:Astroport",
+  "llama:3117:1796688000:Astroport",
   "llama:3144:1753660800:SuperRare",
   "llama:3158:1687824000:Themis Protocol",
   "llama:3188:1795478400:Biswap V3",
@@ -497,6 +498,7 @@
   "llama:6225:1790812800:NEAR Intents",
   "llama:622:1733011200:Clipper",
   "llama:6230:1756080000:Panoptic V1.1",
+  "llama:6246:1796688000:Skate AMM",
   "llama:6262:1748390400:Cork V1",
   "llama:6271:1796256000:Hydration Lending",
   "llama:6288:1768608000:Meteora DAMM V2",
