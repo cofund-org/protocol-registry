@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-12T10:16:50.466Z",
+ "lastRun": "2026-12-12T21:16:25.050Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -417,6 +417,7 @@
   "llama:497:1788134400:Float Protocol",
   "llama:4993:1790035200:Drop",
   "llama:5009:1511049600:Tether",
+  "llama:5035:1796515200:Aquarius Stellar",
   "llama:5092:1791417600:Ethervista",
   "llama:5103:1778371200:Renegade",
   "llama:5109:1720742400:Dough Finance",
@@ -514,6 +515,7 @@
   "llama:6443:1725926400:Indodax",
   "llama:6455:1787875200:Virtue",
   "llama:6461:1793836800:Loopscale Lending",
+  "llama:6493:1796947200:Hylo Protocol",
   "llama:6494:1787443200:Surf Lending",
   "llama:6556:1774656000:GoonFi",
   "llama:6597:1758844800:HyperVault",
