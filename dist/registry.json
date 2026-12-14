@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T17:17:17.096Z",
-  "gitSha": "cea51cc7b7aa1858ba120e6798954c9ca9512173",
-  "digest": "01404491431b6dafbf72a584a4459d2e2762073c7c73f9e7fbd91922e39c4c4b",
+  "generatedAt": "2026-12-14T13:05:54.705Z",
+  "gitSha": "2aca0709e8f9737ca62183b39852e2a85271b560",
+  "digest": "725e562362741d9397ad6871688dd2e8ede0f16d77e8e75428b99c606158ebde",
   "protocols": [
     {
       "slug": "0x",
@@ -1150,7 +1150,7 @@
         "parent#compound-finance"
       ],
       "website": "https://compound.finance",
-      "status": "frozen",
+      "status": "ok",
       "sources": [
         {
           "id": "comet-mainnet-usdc",
@@ -1532,7 +1532,7 @@
             }
           ],
           "proxy": {
-            "implementation": "0x32c42397bC4B9E37061Fb1C7A8B6B55074Fe1ea0",
+            "implementation": "0x15ED8aAE1d74debaD680C3E32bC4994C55e9FfB4",
             "admin": "0xbdE8F31D2DdDA895264e27DD990faB3DC87b372d"
           }
         },
@@ -1715,7 +1715,7 @@
             }
           ],
           "proxy": {
-            "implementation": "0x0d517F7759FD3F083E8B807936e9700B4E1374C2",
+            "implementation": "0x0a45684A7a8700b605Ab7C64DF7611FD6E6EA1d9",
             "admin": "0xbdE8F31D2DdDA895264e27DD990faB3DC87b372d"
           }
         }
@@ -1733,8 +1733,7 @@
           "url": "https://basescan.org/address/0x46e6b214b524310239732D51387075E0e70970bf",
           "source": "onchain"
         }
-      ],
-      "statusReason": "On-chain drift: Comet AERO (cAEROv3): implementation changed: recorded 0x32c42397bC4B9E37061Fb1C7A8B6B55074Fe1ea0, now 0x15ED8aAE1d74debaD680C3E32bC4994C55e9FfB4 (+1 more)"
+      ]
     },
     {
       "slug": "cow-swap",
