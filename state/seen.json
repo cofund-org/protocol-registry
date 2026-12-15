@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-15T04:21:33.330Z",
+ "lastRun": "2026-12-15T21:17:37.252Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -436,6 +436,7 @@
   "llama:5315:1733788800:Clober Liquidity Vault",
   "llama:5320:1794787200:MORE Markets",
   "llama:5350:1784073600:TeleSwap",
+  "llama:5381:1797206400:Lavarage",
   "llama:5411:1788048000:Weft V2",
   "llama:5428:1748217600:Dexodus Finance",
   "llama:542:1536883200:NewDex",
@@ -568,6 +569,7 @@
   "llama:7540:1777420800:Aftermath Perps",
   "llama:7555:1769299200:Matcha",
   "llama:7565:1788566400:Rocket Perp",
+  "llama:7566:1797206400:Omnipair",
   "llama:7578:1782777600:Edel",
   "llama:7578:1794441600:Edel",
   "llama:7613:1710460800:NFPrompt",
@@ -1424,6 +1426,8 @@
   "llama:none:1796515200:Dory",
   "llama:none:1796515200:IOTA EVM",
   "llama:none:1796601600:MSTFinance",
+  "llama:none:1797033600:Bitpanda",
+  "llama:none:1797206400:NiftyConnect",
   "llama:parent#allbridge:1787097600:Allbridge",
   "rekt:https://www.rekt.news/Social-Recovery-Wallets-are-Broken-by-Design",
   "rekt:https://www.rekt.news/defi-ux-problem",
