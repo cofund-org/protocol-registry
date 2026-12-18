@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-17T23:13:11.468Z",
+ "lastRun": "2026-12-18T17:13:45.051Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -577,6 +577,7 @@
   "llama:7798:1792281600:Coffer",
   "llama:7806:1785715200:RISEx",
   "llama:7848:1780876800:Humanity",
+  "llama:7889:1797465600:Flex",
   "llama:7911:1792368000:Vara Bridge",
   "llama:7930:1778457600:Huma",
   "llama:793:1647993600:Cashio",
@@ -1435,6 +1436,8 @@
   "llama:none:1797379200:Initia",
   "llama:none:1797465600:CosmicSignatureGame",
   "llama:none:1797465600:Telos EVM",
+  "llama:none:1797552000:Auric Network",
+  "llama:none:1797552000:stBNB",
   "llama:parent#allbridge:1787097600:Allbridge",
   "llama:parent#meteora:1768608000:Meteora",
   "rekt:https://www.rekt.news/Social-Recovery-Wallets-are-Broken-by-Design",
