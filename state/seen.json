@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-19T05:13:20.668Z",
+ "lastRun": "2026-12-19T19:13:19.203Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -363,6 +363,7 @@
   "llama:4167:1780185600:Fluid Lending",
   "llama:4188:1742256000:Voltage V3",
   "llama:4197:1788566400:Secured Finance Lending",
+  "llama:4198:1797638400:EVAA Protocol",
   "llama:4200:1690502400:Pond0x",
   "llama:4208:1709942400:Juice Finance",
   "llama:4241:1711670400:Lava",
@@ -584,6 +585,7 @@
   "llama:793:1647993600:Cashio",
   "llama:8006:1784678400:AFX Bridge",
   "llama:8034:1787875200:Avici",
+  "llama:8039:1797638400:Panoptic V2",
   "llama:806:1634515200:Glide Finance",
   "llama:807:1652400000:Blizz Finance",
   "llama:809:1627430400:PolyYeld Finance",
@@ -619,6 +621,7 @@
   "llama:944:1689120000:Platypus Finance",
   "llama:948:1638230400:MonoX",
   "llama:956:1708560000:Swarm Markets",
+  "llama:9705:1797552000:Gala Bridge",
   "llama:970:1652227200:Drift Trade",
   "llama:970:1775001600:Drift Trade",
   "llama:970:1797465600:Drift Trade",
@@ -1441,6 +1444,7 @@
   "llama:none:1797552000:Auric Network",
   "llama:none:1797552000:stBNB",
   "llama:parent#allbridge:1787097600:Allbridge",
+  "llama:parent#gala-games:1716163200:Gala Games",
   "llama:parent#meteora:1768608000:Meteora",
   "rekt:https://www.rekt.news/Social-Recovery-Wallets-are-Broken-by-Design",
   "rekt:https://www.rekt.news/defi-ux-problem",
