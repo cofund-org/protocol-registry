@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-22T19:12:59.338Z",
+ "lastRun": "2026-12-23T01:15:43.645Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -1453,6 +1453,7 @@
   "llama:none:1797638400:Gate Web3",
   "llama:none:1797724800:Doge.gay Bridge",
   "llama:none:1797897600:CoTrader (Bancor LM fund)",
+  "llama:none:1797897600:Paribu",
   "llama:parent#allbridge:1787097600:Allbridge",
   "llama:parent#gala-games:1716163200:Gala Games",
   "llama:parent#meteora:1768608000:Meteora",
