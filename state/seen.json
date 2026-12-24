@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-24T03:17:26.122Z",
+ "lastRun": "2026-12-24T07:15:40.763Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -242,6 +242,7 @@
   "llama:2841:1688428800:Rodeo",
   "llama:2843:1793404800:Sovryn Lend",
   "llama:2849:1682380800:MERLIN DEX",
+  "llama:2858:1797638400:GLIF",
   "llama:2862:1686787200:Hyperliquid",
   "llama:286:1665446400:Mango Markets V3",
   "llama:2900:1777507200:Wasabi Perps",
@@ -1455,6 +1456,7 @@
   "llama:none:1797724800:Doge.gay Bridge",
   "llama:none:1797811200:Reflecto USD (RUSD)",
   "llama:none:1797897600:CoTrader (Bancor LM fund)",
+  "llama:none:1797897600:Evernode",
   "llama:none:1797897600:Paribu",
   "llama:parent#allbridge:1787097600:Allbridge",
   "llama:parent#gala-games:1716163200:Gala Games",
