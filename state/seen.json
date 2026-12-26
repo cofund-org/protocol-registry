@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-26T05:13:53.128Z",
+ "lastRun": "2026-12-26T19:11:46.549Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -638,6 +638,7 @@
   "llama:970:1775001600:Drift Trade",
   "llama:970:1797465600:Drift Trade",
   "llama:9714:1797897600:Jasper Vault PPO",
+  "llama:9755:1701648000:Stargate DAO",
   "llama:chain#aeternity:1607385600:Aeternity",
   "llama:chain#bittensor:1719878400:Bittensor",
   "llama:chain#bouncebit:1787097600:BounceBit",
