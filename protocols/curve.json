@@ -10,7 +10,7 @@
     "3"
   ],
   "website": "https://curve.finance",
-  "status": "ok",
+  "status": "frozen",
   "sources": [
     {
       "id": "curve-router-ng-readme",
@@ -138,6 +138,13 @@
       "title": "Curve DEX: Vyper Compiler Bug",
       "url": "https://defillama.com/hacks",
       "source": "defillama"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Curve DEX, $55K lost",
+      "url": "https://defillama.com/hacks",
+      "source": "defillama"
     }
-  ]
+  ],
+  "statusReason": "Reported exploit (defillama, 2026-12-26): Curve DEX, $55K lost"
 }

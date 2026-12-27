@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T13:05:54.705Z",
-  "gitSha": "2aca0709e8f9737ca62183b39852e2a85271b560",
-  "digest": "725e562362741d9397ad6871688dd2e8ede0f16d77e8e75428b99c606158ebde",
+  "generatedAt": "2026-12-27T03:18:27.369Z",
+  "gitSha": "23416d9fe2817eebab7849fab0b5c57e68476fca",
+  "digest": "fb0f0eba6dbff70b21fb21925ca537c1ee4f9b3e7cf7d485ef580ca43e7308c0",
   "protocols": [
     {
       "slug": "0x",
@@ -1882,7 +1882,7 @@
         "3"
       ],
       "website": "https://curve.finance",
-      "status": "ok",
+      "status": "frozen",
       "sources": [
         {
           "id": "curve-router-ng-readme",
@@ -2010,8 +2010,15 @@
           "title": "Curve DEX: Vyper Compiler Bug",
           "url": "https://defillama.com/hacks",
           "source": "defillama"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "Curve DEX, $55K lost",
+          "url": "https://defillama.com/hacks",
+          "source": "defillama"
         }
-      ]
+      ],
+      "statusReason": "Reported exploit (defillama, 2026-12-26): Curve DEX, $55K lost"
     },
     {
       "slug": "eigenlayer",

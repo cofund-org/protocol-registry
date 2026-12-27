@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-26T19:11:46.549Z",
+ "lastRun": "2026-12-27T03:17:55.481Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -342,6 +342,7 @@
   "llama:3988:1785974400:Panther Protocol",
   "llama:3:1660003200:Curve DEX",
   "llama:3:1690675200:Curve DEX",
+  "llama:3:1798243200:Curve DEX",
   "llama:400:1672012800:Amun",
   "llama:4019:1787875200:Ajna V2",
   "llama:401:1626220800:ApeRocket",
@@ -1466,7 +1467,9 @@
   "llama:none:1797897600:Evernode",
   "llama:none:1797897600:Paribu",
   "llama:none:1798070400:Onyx",
+  "llama:none:1798156800:Launchnodes (Lido)",
   "llama:none:1798156800:Sifi",
+  "llama:none:1798243200:BOSS Token",
   "llama:parent#allbridge:1787097600:Allbridge",
   "llama:parent#gala-games:1716163200:Gala Games",
   "llama:parent#meteora:1768608000:Meteora",
