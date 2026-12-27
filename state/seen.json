@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-27T03:17:55.481Z",
+ "lastRun": "2026-12-27T21:12:46.692Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -1470,6 +1470,7 @@
   "llama:none:1798156800:Launchnodes (Lido)",
   "llama:none:1798156800:Sifi",
   "llama:none:1798243200:BOSS Token",
+  "llama:none:1798329600:MOOAR",
   "llama:parent#allbridge:1787097600:Allbridge",
   "llama:parent#gala-games:1716163200:Gala Games",
   "llama:parent#meteora:1768608000:Meteora",
