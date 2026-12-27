@@ -12,7 +12,7 @@
     "parent#compound-finance"
   ],
   "website": "https://compound.finance",
-  "status": "ok",
+  "status": "frozen",
   "sources": [
     {
       "id": "comet-mainnet-usdc",
@@ -594,6 +594,43 @@
       "title": "On-chain drift (chain 8453): Comet WETH (cWETHv3): implementation changed: recorded 0x0d517F7759FD3F083E8B807936e9700B4E1374C2, now 0x0a45684A7a8700b605Ab7C64DF7611FD6E6EA1d9",
       "url": "https://basescan.org/address/0x46e6b214b524310239732D51387075E0e70970bf",
       "source": "onchain"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "On-chain drift (chain 1): Comet USDC (cUSDCv3): admin changed: recorded 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779, now 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0",
+      "url": "https://etherscan.io/address/0xc3d688B66703497DAA19211EEdff47f25384cdc3",
+      "source": "onchain"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "On-chain drift (chain 1): Comet USDS (cUSDSv3): admin changed: recorded 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779, now 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0",
+      "url": "https://etherscan.io/address/0x5D409e56D886231aDAf00c8775665AD0f9897b56",
+      "source": "onchain"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "On-chain drift (chain 1): Comet USDT (cUSDTv3): admin changed: recorded 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779, now 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0",
+      "url": "https://etherscan.io/address/0x3Afdc9BCA9213A35503b077a6072F3D0d5AB0840",
+      "source": "onchain"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "On-chain drift (chain 1): Comet WBTC (cWBTCv3): admin changed: recorded 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779, now 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0",
+      "url": "https://etherscan.io/address/0xe85Dc543813B8c2CFEaAc371517b925a166a9293",
+      "source": "onchain"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "On-chain drift (chain 1): Comet WETH (cWETHv3): admin changed: recorded 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779, now 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0",
+      "url": "https://etherscan.io/address/0xA17581A9E3356d9A858b789D68B4d866e593aE94",
+      "source": "onchain"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "On-chain drift (chain 1): Comet WSTETH (cWstETHv3): admin changed: recorded 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779, now 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0",
+      "url": "https://etherscan.io/address/0x3D0bb1ccaB520A66e607822fC55BC921738fAFE3",
+      "source": "onchain"
     }
-  ]
+  ],
+  "statusReason": "On-chain drift: Comet USDC (cUSDCv3): admin changed: recorded 0x1EC63B5883C3481134FD50D5DAebc83Ecd2E8779, now 0x6eAB7C2e26333037754C5EB53230CC15F2Fa6ff0 (+5 more)"
 }
