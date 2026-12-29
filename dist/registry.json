@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T17:12:56.301Z",
-  "gitSha": "c3ca20fa6a2d20fe5efdb91e0ee0f59c32634355",
-  "digest": "3384a9b95b95de8a2c83e68e389f28c5daed58d5fbdd34edb9a68cb3afda97ac",
+  "generatedAt": "2026-12-29T00:37:52.958Z",
+  "gitSha": "6b883f0eb810f85ca9fa2025b9c86d95dde39b23",
+  "digest": "f388c2502892a42be754081c04af542f6c400d37df9a21a7f406b784ed73f62f",
   "protocols": [
     {
       "slug": "0x",
@@ -2070,7 +2070,7 @@
         "3107"
       ],
       "website": "https://eigenlayer.xyz",
-      "status": "ok",
+      "status": "frozen",
       "sources": [
         {
           "id": "eigenlayer-contracts-readme",
@@ -2158,7 +2158,15 @@
           }
         }
       ],
-      "incidents": []
+      "incidents": [
+        {
+          "date": "2026-12-29",
+          "title": "On-chain drift (chain 1): DelegationManager: implementation changed: recorded 0x6a8BEd4062C895130E2d09bA442D3eCEAd5Df6c2, now 0xdEB0986b082612ecA0FC90F0da2697D684796F1C",
+          "url": "https://etherscan.io/address/0x39053D51B77DC0d36036Fc1fCc8Cb819df8Ef37A",
+          "source": "onchain"
+        }
+      ],
+      "statusReason": "On-chain drift: DelegationManager: implementation changed: recorded 0x6a8BEd4062C895130E2d09bA442D3eCEAd5Df6c2, now 0xdEB0986b082612ecA0FC90F0da2697D684796F1C"
     },
     {
       "slug": "ethena",

@@ -11,7 +11,7 @@
     "3107"
   ],
   "website": "https://eigenlayer.xyz",
-  "status": "ok",
+  "status": "frozen",
   "sources": [
     {
       "id": "eigenlayer-contracts-readme",
@@ -99,5 +99,13 @@
       }
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "date": "2026-12-29",
+      "title": "On-chain drift (chain 1): DelegationManager: implementation changed: recorded 0x6a8BEd4062C895130E2d09bA442D3eCEAd5Df6c2, now 0xdEB0986b082612ecA0FC90F0da2697D684796F1C",
+      "url": "https://etherscan.io/address/0x39053D51B77DC0d36036Fc1fCc8Cb819df8Ef37A",
+      "source": "onchain"
+    }
+  ],
+  "statusReason": "On-chain drift: DelegationManager: implementation changed: recorded 0x6a8BEd4062C895130E2d09bA442D3eCEAd5Df6c2, now 0xdEB0986b082612ecA0FC90F0da2697D684796F1C"
 }
