@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-29T13:15:33.249Z",
+ "lastRun": "2026-12-29T17:13:54.294Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -405,6 +405,7 @@
   "llama:4585:1795305600:Endurance Bridge",
   "llama:458:1667260800:Save",
   "llama:458:1667347200:Save",
+  "llama:458:1798416000:Save",
   "llama:4617:1783900800:Chi Protocol",
   "llama:4620:1772755200:SolvBTC",
   "llama:4639:1706140800:Saga",
@@ -431,6 +432,7 @@
   "llama:496:1675296000:Orion Pools",
   "llama:497:1642204800:Float Protocol",
   "llama:497:1788134400:Float Protocol",
+  "llama:4987:1797984000:Opus",
   "llama:4989:1798243200:Velo Finance",
   "llama:4993:1790035200:Drop",
   "llama:5009:1511049600:Tether",
@@ -643,6 +645,7 @@
   "llama:944:1689120000:Platypus Finance",
   "llama:948:1638230400:MonoX",
   "llama:956:1708560000:Swarm Markets",
+  "llama:9675:1798502400:Brasil Bitcoin",
   "llama:9705:1797552000:Gala Bridge",
   "llama:970:1652227200:Drift Trade",
   "llama:970:1775001600:Drift Trade",
