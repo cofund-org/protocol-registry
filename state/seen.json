@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-31T21:12:54.822Z",
+ "lastRun": "2026-12-31T22:14:00.071Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -619,6 +619,7 @@
   "llama:8278:1797379200:Ammalgam DLEX",
   "llama:830:1648339200:Revest Finance",
   "llama:8396:1794355200:Rujira AMM Strategies",
+  "llama:8492:1798675200:Liberty Swap",
   "llama:8544:1798156800:Umbra Privacy V1",
   "llama:8575:1794528000:Pennysia",
   "llama:859:1637798400:Snowdog",
@@ -1497,6 +1498,9 @@
   "llama:none:1798329600:MOOAR",
   "llama:none:1798416000:Nexion (LP Rewards)",
   "llama:none:1798416000:Ultron (Bridge)",
+  "llama:none:1798588800:FlashMall",
+  "llama:none:1798588800:Minswap (Farming Wallet)",
+  "llama:none:1798588800:WhaleBit CES",
   "llama:parent#allbridge:1787097600:Allbridge",
   "llama:parent#gala-games:1716163200:Gala Games",
   "llama:parent#meteora:1768608000:Meteora",
