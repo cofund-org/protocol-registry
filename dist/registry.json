@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T00:37:52.958Z",
-  "gitSha": "6b883f0eb810f85ca9fa2025b9c86d95dde39b23",
-  "digest": "f388c2502892a42be754081c04af542f6c400d37df9a21a7f406b784ed73f62f",
+  "generatedAt": "2027-01-02T04:16:30.189Z",
+  "gitSha": "811396062750c83afe0b1909acb710c866220329",
+  "digest": "c62184a090457da8595816522c34b16e45536bd101654ee13417a3671315f215",
   "protocols": [
     {
       "slug": "0x",
@@ -4587,7 +4587,7 @@
         "8916"
       ],
       "website": "https://relay.link",
-      "status": "ok",
+      "status": "frozen",
       "sources": [
         {
           "id": "relay-depository-prod",
@@ -4712,7 +4712,15 @@
           ]
         }
       ],
-      "incidents": []
+      "incidents": [
+        {
+          "date": "2027-01-01",
+          "title": "Relay: Bridge Logic Flaw, $10.9M lost",
+          "url": "https://defillama.com/hacks",
+          "source": "defillama"
+        }
+      ],
+      "statusReason": "Reported exploit (defillama, 2027-01-01): Relay: Bridge Logic Flaw, $10.9M lost"
     },
     {
       "slug": "robinhood-chain-bridge",

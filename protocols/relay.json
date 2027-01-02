@@ -10,7 +10,7 @@
     "8916"
   ],
   "website": "https://relay.link",
-  "status": "ok",
+  "status": "frozen",
   "sources": [
     {
       "id": "relay-depository-prod",
@@ -135,5 +135,13 @@
       ]
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "date": "2027-01-01",
+      "title": "Relay: Bridge Logic Flaw, $10.9M lost",
+      "url": "https://defillama.com/hacks",
+      "source": "defillama"
+    }
+  ],
+  "statusReason": "Reported exploit (defillama, 2027-01-01): Relay: Bridge Logic Flaw, $10.9M lost"
 }
