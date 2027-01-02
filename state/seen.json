@@ -1,5 +1,5 @@
 {
- "lastRun": "2027-01-01T23:13:08.899Z",
+ "lastRun": "2027-01-02T02:17:46.961Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -1501,6 +1501,7 @@
   "llama:none:1798588800:FlashMall",
   "llama:none:1798588800:Minswap (Farming Wallet)",
   "llama:none:1798588800:WhaleBit CES",
+  "llama:none:1798675200:ARESSHIELD",
   "llama:parent#allbridge:1787097600:Allbridge",
   "llama:parent#gala-games:1716163200:Gala Games",
   "llama:parent#meteora:1768608000:Meteora",
